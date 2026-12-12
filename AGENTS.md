@@ -64,6 +64,7 @@ For multi-step tasks, state a brief plan with verification at each step.
 
 ## 7. Git Workflow
 
+- Before starting a new feature, create a dedicated Git worktree with its own `feat/...` branch from `main`. Implement and test the feature in that worktree.
 - Conventional Commits required: `feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `test:`, `ci:`, `build:`, `perf:`, `style:`
 - Keep PRs small and focused — one concern per PR.
 - Write meaningful commit messages explaining why, not what.

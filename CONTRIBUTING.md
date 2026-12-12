@@ -5,8 +5,8 @@ Thank you for contributing! This document covers the workflow, conventions, and 
 ## Getting Started
 
 1. Fork and clone the repository
-2. Run `npm install` to set up dev dependencies (commitlint)
-3. Create a branch from `main`
+2. Create a branch from `main`. For each new feature, create a dedicated worktree and feature branch together, e.g. `git worktree add -b feat/add-user-auth ../add-user-auth main`.
+3. For feature work, enter the new worktree (e.g. `cd ../add-user-auth`). Run `npm install` to set up dev dependencies (commitlint), then develop and test there.
 
 ## Git Workflow
 
